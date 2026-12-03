@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+*.keystore
+*.jks
+release/
+desktop.ini
+Thumbs.db
+.kotlin/
+*.apk
+*.aab
+key.properties
+*.p12
+*.pem

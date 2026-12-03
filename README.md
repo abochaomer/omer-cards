@@ -17,10 +17,10 @@ Design a professional digital business card with your photo, details and a QR co
 
 ## Screenshots
 
-<img src="docs/screenshots/en-1.webp" width="220" alt="">
-<img src="docs/screenshots/en-2.webp" width="220" alt="">
-<img src="docs/screenshots/en-3.webp" width="220" alt="">
-<img src="docs/screenshots/en-4.webp" width="220" alt="">
+<img src="docs/screenshots/en-1.webp" width="200" alt="">
+<img src="docs/screenshots/en-2.webp" width="200" alt="">
+<img src="docs/screenshots/en-3.webp" width="200" alt="">
+<img src="docs/screenshots/en-4.webp" width="200" alt="">
 
 <div dir="rtl">
 
@@ -28,10 +28,10 @@ Design a professional digital business card with your photo, details and a QR co
 
 </div>
 
-<img src="docs/screenshots/ar-1.webp" width="220" alt="">
-<img src="docs/screenshots/ar-2.webp" width="220" alt="">
-<img src="docs/screenshots/ar-3.webp" width="220" alt="">
-<img src="docs/screenshots/ar-4.webp" width="220" alt="">
+<img src="docs/screenshots/ar-1.webp" width="200" alt="">
+<img src="docs/screenshots/ar-2.webp" width="200" alt="">
+<img src="docs/screenshots/ar-3.webp" width="200" alt="">
+<img src="docs/screenshots/ar-4.webp" width="200" alt="">
 
 ---
 
